@@ -1,6 +1,6 @@
 ### 1. Human vs Wall : 
-![](C:\Users\wonwo\Desktop\2017 2학기(31)\네트워크\Homework\팀플\땅망겜.png)
-플레이어는 벽을 부술 도구(숟가락, 드릴, 등)를 시청자들의 투표에 의해 결정 받는다. 이후 게임이 시작되면 시청자들은 채팅을 이용(키워드 기능)하여 여러가지 벽을 생성한다. 플레이어는 지정된 시간안에 모든 벽을 부수면 승리, 시청자들은 벽을 생성하여 버텨야 승리하는 게임이다.
+<pre><code>Player gets tool to smash wall(spoon, drill, etc) by viewer's vote. After the game starts, viewers can create various walls by chatting specific keywords. If player break every walls within time, player wins. If not, viewers win.</code></pre>
+
 2.	유사 앵그리버드 : 플레이어는 우선 투척물과 투척 도구를 시청자들의 투표로 결정 받는다. 이후 결정 된 것들로 랜덤으로 생성된 스테이지를 클리어 하는 것이 목표인 게임이다. 게임은 특수 오브젝트를 투척물로 파괴하면 클리어.
 3.	보물찾기 : 플레이어는 땅을 파서 가장 밑에 있는 보물을 얻는 것이 목표인 게임이다. 시청자는 게임 시작 전에 키워드 채팅을 이용하여 지뢰를 설치한다. 게임이 시작되면 플레이어는 이 지뢰들을 피하여 보물을 획득하여야 한다.
 4.	고향만두 : 시청자들은 손님, 플레이어는 주방장으로 손님의 주문(시청자들의 채팅)을 받아 재료를 선택하여 음식(만두)를 만들어 최대한의 수익(스코어)을 내는 것이 목표이다.
