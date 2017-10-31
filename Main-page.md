@@ -34,23 +34,23 @@ The functions provided for this purpose are as follows.
 ## 7. Member introduction
 -------------------------
 <pre><code>Yun, Jieun
-- Github : 
+- Github : https://github.com/wonwoowon
 - Documentation
 - Web server programming
 - Game source design
 </code></pre>
 <pre><code>Lee, Subin
-- Github : 
+- Github : https://github.com/neolgu
 - Game programming
 - Web server programming
 </code></pre>
 <pre><code>Kim, Jeongmin
--Github : 
+-Github : https://github.com/Kjm04175
 - Game programming
 - Game design
 </code></pre>
 <pre><code>Jang, Hwijun
-- Github : 
+- Github : https://github.com/201635848
 - Web front programming
 </code></pre>
 --------------------------
