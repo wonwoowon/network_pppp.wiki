@@ -26,8 +26,7 @@ The functions provided for this purpose are as follows.
 **Preparing**
 
 ## 5. Tech we used
-- architecture
-- flow chart
+[Architecture and Tech](https://github.com/wonwoowon/network_pppp/wiki/Architecture-and-Tech)
 
 ## 6. Timeline
 
