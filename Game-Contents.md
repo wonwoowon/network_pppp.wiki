@@ -1,8 +1,8 @@
 # Description
 
 > These are games we'll going to make within term project progress. 
-> Titles are working title and will be changed when the game is fully developed.
-> And these are sample layout of game and will be changed afterwards.
+> Titles now are working title and will be changed when the game is fully developed.
+> And these are sample layout of games and will be changed afterwards.
 
 ### 1. Human vs Wall : 
 ![Humanvswall](https://github.com/wonwoowon/network_pppp/blob/master/wall.png)
