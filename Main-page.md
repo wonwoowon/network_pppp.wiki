@@ -13,6 +13,7 @@ The functions provided for this purpose are as follows.
 #### Viewers
 > Basically, viewers can communicate with each other by chatting and can check game state by streaming.
 > When voting event occurs, within time limit, result of voting will be reflected in real time and change game factors.
+> And we'll going to add block function in chatting.
 
 #### Streamers
 > Streamer can send own screen by streaming, and can see chatting in real time.
