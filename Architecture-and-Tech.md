@@ -5,7 +5,7 @@
 ## Project Layout
 
 ### 1. Voting
-![voting](https://github.com/wonwoowon/network_pppp/blob/master/voting.png)
+![voting](https://github.com/wonwoowon/network_pppp/blob/master/img/voting.png)
 
 
 > This is a simple layout of voting system. 
@@ -14,7 +14,7 @@
 
 
 ### 2. Chatting keyword
-![keyword chatting](https://github.com/wonwoowon/network_pppp/blob/master/keyword.png)
+![keyword chatting](https://github.com/wonwoowon/network_pppp/blob/master/img/keyword.png)
 
 
 > If viewer input specific keyword, event occurs.
@@ -22,14 +22,14 @@
 
 
 ### 3. Chatting
-![chat](https://github.com/wonwoowon/network_pppp/blob/master/chat%20content.png)
+![chat](https://github.com/wonwoowon/network_pppp/blob/master/img/chat%20content.png)
 
 
 > If viewers chat in the web, server send chat log to the game screen.
 
 
 ### 4. User selection
-![user selection](https://github.com/wonwoowon/network_pppp/blob/master/selection.png)
+![user selection](https://github.com/wonwoowon/network_pppp/blob/master/img/selection.png)
 
 
 > If viewers provide opinion in the chat, server sends the list to the streamer and choose one.
@@ -39,7 +39,7 @@
 
 ## Tech we use
 
-![architecture](https://github.com/wonwoowon/network_pppp/blob/master/architecture.png)
+![architecture](https://github.com/wonwoowon/network_pppp/blob/master/img/architecture.png)
 
 
 > We'll make contents with Unity(C#).
