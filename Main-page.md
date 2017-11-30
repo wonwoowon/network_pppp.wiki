@@ -31,7 +31,7 @@ The functions provided for this purpose are as follows.
 
 ## 6. Timeline
 
-![timeline](https://github.com/wonwoowon/network_pppp/blob/master/timeline.png)
+![timeline](https://github.com/wonwoowon/network_pppp/blob/master/img/timeline.png)
 ## 7. Member introduction
 -------------------------
 <pre><code>Yun, Jieun
