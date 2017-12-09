@@ -22,13 +22,7 @@ Game clears when the specific object is destroyed.</code></pre>
 Viewers place bombs before the game starts by chatting keywords.
 Player should find treasure and avoid bombs!</code></pre>
 
-### 4. cooking mandoo : 
-![mandoo](https://github.com/wonwoowon/network_pppp/blob/master/img/mandoo.png)
-<pre><code>This game is to make money by selling dumpling.
-Viewers become customer, and player is cook.
-Player gets order and make delicious dumpling to earn money!</code></pre>
-
-### 5. Mass giant : 
+### 4. Mass giant : 
 ![massgiant](https://github.com/wonwoowon/network_pppp/blob/master/img/boss.png)
 <pre><code>Viewers become boss and player have to beat up this giant.
 Viewers vote the pattern of the character and player avoid it.
