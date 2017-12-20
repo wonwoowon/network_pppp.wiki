@@ -1,8 +1,8 @@
 # Description
 
-> These are games we'll going to make within term project progress. 
-> Titles now are working title and will be changed when the game is fully developed.
-> And these are sample layout of games and will be changed afterwards.
+> These are games we made during term project period.
+> Made by Unity.
+> You can see more detail in the each link.
 
 ### 1. [Clicker Game](https://github.com/wonwoowon/network_pppp/wiki/Clicker-Game) : 
 ![Humanvswall](https://github.com/wonwoowon/network_pppp/blob/master/img/wall.png)
