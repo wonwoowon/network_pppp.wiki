@@ -1,2 +1,2 @@
 >Network Boss game
-![mainmenu](network_pppp/img/MainMenu_bossgame.PNG)
+![mainmenu](https://github.com/wonwoowon/network_pppp/wiki/Main-page/MainMenu_bossgame.PNG)
