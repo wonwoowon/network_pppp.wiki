@@ -36,22 +36,27 @@ The functions provided for this purpose are as follows.
 -------------------------
 <pre><code>Yun, Jieun
 - Github : https://github.com/wonwoowon
+- Made chat-bot
+- Node.js socket programming
 - Documentation
-- Web server programming
-- Game source design
 </code></pre>
 <pre><code>Lee, Subin
 - Github : https://github.com/neolgu
-- Game programming
-- Web server programming
+- Made throwing Game
+- Made chat-bot
+- Node.js socket programming
+- Streamer
 </code></pre>
 <pre><code>Kim, Jeongmin
--Github : https://github.com/Kjm04175
-- Game programming
-- Game design
+- Github : https://github.com/Kjm04175
+- Made boss game
+- Made clicker game
+- C# socket programming
 </code></pre>
 <pre><code>Jang, Hwijun
 - Github : https://github.com/201635848
-- Web front programming
+- Made digging game
+- C# socket programming
+- Game design
 </code></pre>
 --------------------------
