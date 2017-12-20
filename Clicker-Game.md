@@ -1,1 +1,1 @@
->clicker game
+![gameScreenShot](https://github.com/wonwoowon/network_pppp/blob/master/img/wallGame.png)
