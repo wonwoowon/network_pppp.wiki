@@ -27,7 +27,7 @@ The functions provided for this purpose are as follows.
 ## 3. Our game contents
 [Game Contents Description](https://github.com/wonwoowon/network_pppp/wiki/Game-Contents)
 
-## 4. [ChatBot](https://github.com/wonwoowon/network_pppp/wiki/Chat Bot)
+## 4. [ChatBot](https://github.com/wonwoowon/network_pppp/wiki/ChatBot)
 Add your streamer code next to 'botpassword' and your channel name next to 'channelName'.
 And bot will be added in your viewers list.
 
