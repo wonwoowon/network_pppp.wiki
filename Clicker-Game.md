@@ -16,17 +16,17 @@
 ***
 
 &nbsp;
-## **특징**
+## **Special Point**
 
- * 시청자가 많아지면 많아질수록 기하급수적으로 증가하는 난이도.<br/>
- * 단조로운 플레이를 방지하기 위한 확률적인 요소의 추가<br/>
+ * As the number of viewers increases, the difficulty increases exponentially<br/>
+ * Adding a stochastic element to prevent monotonous and boring play<br/>
 
 ***
 
 &nbsp;
-## **연결 방식**
+## **Socket Connect**
 
-먼저 게임이 시작되면 게임 클라이언트가 챗봇 서버에게 투표의 시작을 알립니다. 챗봇 서버는 투표가 시작한다는 것을 소켓 통신을 통하여 확인한 후에 스트리밍 채팅창에 이를 알립니다. 채팅창에 주어진 명령어가 입력되면 서버는 이를 확인하고 게임 클라이언트에게 전달해줍니다. 게임 클라이언트를 다시금 소켓 통신을 통하여 서버의 알림을 확인하고 새로운 벽을 생성하게 됩니다. <br/>
+When the game first starts, the game client notifies the chatbot server of the start of the vote. The chatbot server notifies the streaming chat window after confirming the protocol that initiates voting through socket communication. When the primary key and keyword are entered in the chat window, the server confirms it and sends it to the game client. The game client will create a new wall by checking the voting result cast by the server. <br/>
 
 <br/><br/>
 다른 게임은 [여기](https://github.com/wonwoowon/network_pppp/wiki/Game-Contents)를 참조하세요
