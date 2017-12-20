@@ -12,8 +12,8 @@ If player break every walls within time, player wins. If not, viewers win.</code
 
 ### 2. [Throw ball](https://github.com/wonwoowon/network_pppp/wiki/Throwing-Ball) : 
 ![Throw ball](https://github.com/wonwoowon/network_pppp/blob/master/img/angry.png)
-<pre><code>Player gets type of ball and throwing tool by viewer's vote.
-With the tools chosen, clear the random-made stage!
+<pre><code>Player gets type of balls by viewer's vote.
+With the tools chosen, clear the 1 ~ 5 stage!
 Game clears when the specific object is destroyed.</code></pre>
 
 ### 3. [Treasure Hunt](https://github.com/wonwoowon/network_pppp/wiki/TreasureHunt-Game) :
