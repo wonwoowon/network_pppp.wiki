@@ -16,7 +16,7 @@ If player break every walls within time, player wins. If not, viewers win.</code
 With the tools chosen, clear the random-made stage!
 Game clears when the specific object is destroyed.</code></pre>
 
-### 3. treasure hunt : 
+### 3. [Treasure Hunt](https://github.com/wonwoowon/network_pppp/wiki/TreasureHunt-Game) 
 ![treasure hunt](https://github.com/wonwoowon/network_pppp/blob/master/img/ground.png)
 <pre><code>This game is to dig in to get the treasure buried deep in the ground.
 Viewers place bombs before the game starts by chatting keywords.
