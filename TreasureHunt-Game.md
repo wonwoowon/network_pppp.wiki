@@ -2,7 +2,7 @@
 
 ![StartPoint](https://github.com/wonwoowon/network_pppp/blob/master/img/TreasureHunt_startPoint_image.PNG)
 
-> *Watch out bomb! Get the Treasure! Conserve the health!*
+> *Watch out for bomb! Get the Treasure! Protect the health!*
 
 ***
 
@@ -11,9 +11,9 @@
 
 ![TreasureHunt_Play_image](https://github.com/wonwoowon/network_pppp/blob/master/img/TreasureHunt_Play_image.PNG)
 
-The Treasure Hunt Game is a game in which streamers control player characters and then dig down the ground to avoid traps that viewers make on maps through vote.
+The Treasure Hunt Game is a game which streamers control player characters and then dig down the ground to avoid traps that viewers make on the maps through vote.
 
-From the top of the map with a limited area, the Player digs into the ground towards the safety zone. By voting with keywords, viewers create bombs in random locations on the map. Players must dig in the ground to avoid bombs that can't be found anywhere. By getting the treasure you see on the map, After you reach the safe zone, you can pay for to recover a little strength.
+From the top of the map with a limited area, the Player digs into the ground towards the safety zone. By voting with keywords, viewers create bombs in random locations on the map. Players must dig in the ground and avoid bombs that can be found anywhere. By getting the treasure you see on the map, after you reach the safe zone, you can pay for to recover a little strength.
 
 ***
 
