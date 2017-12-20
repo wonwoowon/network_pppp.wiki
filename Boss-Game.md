@@ -33,14 +33,14 @@
 
 ### **Etc**
 
->[Chat Bot](https://github.com/wonwoowon/network_pppp/wiki/Chat-Bot)을 통하여 스트리밍 사이트와 통신을 진행합니다.
+> Communicate with streaming site with [Chat Bot](https://github.com/wonwoowon/network_pppp/wiki/Chat-Bot).
 
 V means pattern by vote, b means basic pattern.<br/>
 Pattern 1(v) : Block movement by spreading out water bubbles.<br/>
 Pattern 2(v) : Shoot powerful laser, and shock wave spreads.<br/>
 Pattern 3(v) : Punch left palm, and make three bouncy balls.<br/>
 Pattern 4(b) : Thorns fall from the ceiling.<br/>
-Pattern 5(b) : Thorns grow from the ground하단으로부터 가시가 솟아오릅니다.<br/>
+Pattern 5(b) : Thorns grow from the ground.<br/>
 Pattern 6(b) : Boss shoot three balls targeted to the user.<br/>
 Pattern 7(b) : Boss summons little monster. This will vanish after user attack it.<br/>
 <br/><br/>
