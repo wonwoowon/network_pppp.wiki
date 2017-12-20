@@ -4,7 +4,7 @@
 > Titles now are working title and will be changed when the game is fully developed.
 > And these are sample layout of games and will be changed afterwards.
 
-### 1. Human vs Wall : 
+### 1. [Clicker Game](https://github.com/wonwoowon/network_pppp/wiki/Clicker-Game) : 
 ![Humanvswall](https://github.com/wonwoowon/network_pppp/blob/master/img/wall.png)
 <pre><code>Player gets tool to smash wall(spoon, drill, etc) by viewer's vote. 
 After the game starts, viewers can create various walls by chatting specific keywords. 
