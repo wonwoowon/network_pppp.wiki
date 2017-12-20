@@ -22,7 +22,7 @@ Game clears when the specific object is destroyed.</code></pre>
 Viewers place bombs before the game starts by chatting keywords.
 Player should find treasure and avoid bombs!</code></pre>
 
-### 4. Mass giant : 
+### 4. [Mass Giant](https://github.com/wonwoowon/network_pppp/wiki/Boss-Game) : 
 ![massgiant](https://github.com/wonwoowon/network_pppp/blob/master/img/boss.png)
 <pre><code>Viewers become boss and player have to beat up this giant.
 Viewers vote the pattern of the character and player avoid it.
