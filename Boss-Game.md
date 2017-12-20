@@ -20,6 +20,7 @@
 
 
 ### **투표 진행방식**
+![voting](https://github.com/wonwoowon/network_pppp/blob/master/img/voting.png)
 > 유저가 게임을 시작하면 게임 클라이언트는 [Chat Bot](https://github.com/wonwoowon/network_pppp/wiki/Chat-Bot)에게 연결을 설정합니다. 이어서, 게임 시작부터 정해진 주기마다, primary key에 속하는 투표번호를 선정해 투표를 진행하게 됩니다.
 > 클라이언트가 투표의 시작을 챗봇 서버에 알리면, 챗봇 서버는 투표가 설정될 때 포함된 시간동안 투표를 진행합니다.
 >정해진 시간동안 진행된 투표의 결과는 서버가 보낸 결과 패킷을 통해여 게임에게 전달되고, 게임 클라이언트가 이를 게임에 적용시킵니다. 
