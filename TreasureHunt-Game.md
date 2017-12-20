@@ -7,7 +7,7 @@
 ***
 
 &nbsp;
-## Outline
+## **Outline**
 
 ![TreasureHunt_Play_image](https://github.com/wonwoowon/network_pppp/blob/master/img/TreasureHunt_Play_image.PNG)
 
@@ -18,7 +18,7 @@ From the top of the map with a limited area, the Player digs into the ground tow
 ***
 
 &nbsp;
-## Game Structure
+## **Game Structure**
 
 ![Menu_image](https://github.com/wonwoowon/network_pppp/blob/master/img/TreasureHunt_Menu_image.PNG)
 
@@ -39,7 +39,7 @@ When the game starts, the game client implements without traps. Next, use the Ch
 ***
 
 &nbsp;
-## Socket communication
+## **Socket communication**
 
 TreasureHunt Game uses **Keyword voting.**
 
