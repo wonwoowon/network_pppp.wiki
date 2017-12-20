@@ -53,5 +53,5 @@
 게임에 대한 작동을 수행합니다.
 게임들에 대한 설명은 [여기](https://github.com/wonwoowon/network_pppp/wiki/Game-Contents)를 참조해주세요.
 ### **ClientThread**<br/>
-**sender : **
-**receiver : **
+**sender :**
+**receiver :**
