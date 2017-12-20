@@ -53,5 +53,5 @@
 게임에 대한 작동을 수행합니다.
 게임들에 대한 설명은 [여기](https://github.com/wonwoowon/network_pppp/wiki/Game-Contents)를 참조해주세요.
 ### **ClientThread**<br/>
-**sender :**
-**receiver :**
+**sender :** maximum byte is 2000//After the connection is established, it can be called any number of times within the same project.<br/>
+**receiver :** it receiving connections from the server within the thread. If a message containing a specific instruction is found, the changes are applied in a way that does not affect the main thread.<br/>
