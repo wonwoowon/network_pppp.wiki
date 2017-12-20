@@ -10,7 +10,7 @@
 After the game starts, viewers can create various walls by chatting specific keywords. 
 If player break every walls within time, player wins. If not, viewers win.</code></pre>
 
-### 2. Throw ball : 
+### 2. [Throw ball](https://github.com/wonwoowon/network_pppp/wiki/Throwing-Ball) : 
 ![Throw ball](https://github.com/wonwoowon/network_pppp/blob/master/img/angry.png)
 <pre><code>Player gets type of ball and throwing tool by viewer's vote.
 With the tools chosen, clear the random-made stage!
