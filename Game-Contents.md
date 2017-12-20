@@ -5,25 +5,9 @@
 > You can see more detail in the each link.
 
 ### 1. [Clicker Game](https://github.com/wonwoowon/network_pppp/wiki/Clicker-Game) : 
-![Humanvswall](https://github.com/wonwoowon/network_pppp/blob/master/img/wall.png)
-<pre><code>Player gets tool to smash wall(spoon, drill, etc) by viewer's vote. 
-After the game starts, viewers can create various walls by chatting specific keywords. 
-If player break every walls within time, player wins. If not, viewers win.</code></pre>
 
 ### 2. [Throw ball](https://github.com/wonwoowon/network_pppp/wiki/Throwing-Ball) : 
-![Throw ball](https://github.com/wonwoowon/network_pppp/blob/master/img/angry.png)
-<pre><code>Player gets type of balls by viewer's vote.
-With the tools chosen, clear the 1 ~ 5 stage!
-Game clears when the specific object is destroyed.</code></pre>
 
 ### 3. [Treasure Hunt](https://github.com/wonwoowon/network_pppp/wiki/TreasureHunt-Game) :
-![treasure hunt](https://github.com/wonwoowon/network_pppp/blob/master/img/ground.png)
-<pre><code>This game is to dig in to get the treasure buried deep in the ground.
-Viewers place bombs before the game starts by chatting keywords.
-Player should find treasure and avoid bombs!</code></pre>
 
 ### 4. [Mass Giant](https://github.com/wonwoowon/network_pppp/wiki/Boss-Game) : 
-![massgiant](https://github.com/wonwoowon/network_pppp/blob/master/img/boss.png)
-<pre><code>Viewers become boss and player have to beat up this giant.
-Viewers vote the pattern of the character and player avoid it.
-Streaming has 3 or more secs of delay, so player cannot expect the attack.</code></pre>
