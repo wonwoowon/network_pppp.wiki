@@ -34,5 +34,6 @@ When the game first starts, the game client notifies the chatbot server of the s
 
 While the primary key and keyword are entered in the chat window, the server confirms it and sends it to the game client. The game client will create a new wall by checking the voting result cast by the server. <br/>
 
+***
 <br/><br/>
-다른 게임은 [여기](https://github.com/wonwoowon/network_pppp/wiki/Game-Contents)를 참조하세요
+For more information about other games, please see [here](https://github.com/wonwoowon/network_pppp/wiki/Game-Contents).
