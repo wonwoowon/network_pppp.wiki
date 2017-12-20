@@ -19,4 +19,4 @@ Basic voting is a popular vote, with options. The game is forwarded to the playe
 Vote keywords are given the word to the client to inform the viewer that the keyword is typed each time.
 
 ## 4. Vote Protocol
-Vote Protocol
+[Vote Protocol](https://github.com/wonwoowon/network_pppp/wiki/Vote-Protocol)
