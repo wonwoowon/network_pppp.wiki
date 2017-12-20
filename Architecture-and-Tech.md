@@ -39,7 +39,7 @@
 
 ## Tech we use
 
-![architecture](https://github.com/wonwoowon/network_pppp/blob/master/img/architecture.png)
+![architecture](https://github.com/wonwoowon/network_pppp/blob/master/img/archi.png)
 
 
 > We'll make contents with Unity(C#).
