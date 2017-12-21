@@ -34,10 +34,13 @@ And bot will be added in your viewers list.
 ## 5. Tech we used
 [Architecture and Tech](https://github.com/wonwoowon/network_pppp/wiki/Architecture-and-Tech)
 
-## 6. Timeline
+## 6. Demo Video
+[Youtube](https://www.youtube.com/watch?v=VnEOZKijL38&t=5s)
+
+## 7. Timeline
 ![timeline](https://github.com/wonwoowon/network_pppp/blob/master/img/timeline.png)
 
-## 7. Member introduction
+## 8. Member introduction
 -------------------------
 <pre><code>Yun, Jieun
 - Github : https://github.com/wonwoowon
