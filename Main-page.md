@@ -35,7 +35,7 @@ And bot will be added in your viewers list.
 [Architecture and Tech](https://github.com/wonwoowon/network_pppp/wiki/Architecture-and-Tech)
 
 ## 6. Demo Video
-[Youtube](https://www.youtube.com/watch?v=VnEOZKijL38&t=5s)
+[Youtube](https://www.youtube.com/watch?v=jDBHnVIh52Y)
 
 ## 7. Timeline
 ![timeline](https://github.com/wonwoowon/network_pppp/blob/master/img/timeline.png)
